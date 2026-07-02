@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1º Ano B - Colégio Estadual Presidente Vargas</title>
+    <style>
+        /* --- Configurações Gerais e Cores --- */
+        :root {
+            --cor-primaria: #0d47a1; /* Azul Escolar */
+            --cor-secundaria: #1b5e20; /* Verde (Copa/Brasil) */
+            --cor-fundo: #f4f6f9;
+            --cor-texto: #333333;
+            --cor-card: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            line-height: 1.6;
+        }
+
+        /* --- Cabeçalho (Header) --- */
+        header {
+            background: linear-gradient(135deg, var(--cor-primaria), #1565c0);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* --- Barra de Navegação --- */
+        nav {
+            background-color: #0a3678;
+            sticky: top;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 1rem 1.5rem;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: var(--cor-secundaria);
+        }
+
+        /* --- Layout Principal --- */
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* --- Seções de Conteúdo --- */
+        section {
+            background-color: var(--cor-card);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--cor-primaria);
+            border-bottom: 3px solid var(--cor-secundaria);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        /* --- Estilização da enquete da Copa --- */
+        .ranking-copa {
+            margin: 1.5rem 0;
+            background: #f9f9f9;
+            border-left: 5px solid var(--cor-secundaria);
+            padding: 1rem;
+            border-radius: 4px;
+        }
+
+        .ranking-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            padding-bottom: 0.2rem;
+            border-bottom: 1px dashed #ddd;
+        }
+
+        /* --- Dicas do ENEM --- */
+        .enem-dicas {
+            list-style-type: square;
+            margin-left: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .enem-dicas li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* --- Barra Lateral (Sidebar) --- */
+        aside {
+            background-color: var(--cor-card);
+            padding: 2rem;
+            border-radius: 8px;
+            height: fit-content;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        aside h3 {
+            color: var(--cor-primaria);
+            margin-bottom: 1rem;
+        }
+
+        .info-escola p {
+            font-size: 0.95rem;
+            margin-bottom: 0.8rem;
+        }
+
+        /* --- Rodapé (Footer) --- */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 1rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>1º Ano B</h1>
+        <p>Colégio Estadual Presidente Vargas — Pinhal de São Bento, Paraná</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#sobre">A Turma</a></li>
+            <li><a href="#copa">Copa do Mundo</a></li>
+            <li><a href="#enem">O ENEM</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        
+        <main>
+            <section id="sobre">
+                <h2>Nossa Turma</h2>
+                <p>Bem-vindos ao espaço virtual do <strong>1º Ano B</strong>! Iniciando nossa jornada no Ensino Médio no Colégio Estadual Presidente Vargas, nossa turma é conhecida pela energia, união e pelos debates calorosos durante os intervalos (e, às vezes, nas aulas de sociologia!).</p>
+                <p>Aqui, nós compartilhamos ideias, organizamos nossos estudos e, claro, também tiramos um tempo para discutir sobre futebol, o futuro e os desafios que nos esperam nos próximos anos.</p>
+            </section>
+
+            <section id="copa">
+                <h2>Quem Ganha a Copa do Mundo?</h2>
+                <p>A febre do futebol sempre toma conta da nossa sala. Entre um lance e outro, a turma do 1º B se reuniu para fazer um bolão oficial e debater quem tem mais chances de levantar a taça mais cobiçada do planeta.</p>
+                <p>O otimismo com a nossa Seleção Brasileira é gigante, mas há quem prefira manter os pés no chão ou apostar nos rivais europeus. Veja como ficou o topo do palpite oficial da nossa galera:</p>
+                
+                <div class="ranking-copa">
+                    <div class="ranking-item">
+                        <span><strong>1º Lugar: Brasil 🇧🇷</strong> (A grande maioria confia no hexa)</span>
+                        <span>65% dos votos</span>
+                    </div>
+                    <div class="ranking-item">
+                        <span><strong>2º Lugar: França 🇫🇷</strong> (Sempre perigosa e com elenco forte)</span>
+                        <span>15% dos votos</span>
+                    </div>
+                    <div class="ranking-item">
+                        <span><strong>3º Lugar: Argentina 🇦🇷</strong> (Os rivais sul-americanos correm por fora)</span>
+                        <span>10% dos votos</span>
+                    </div>
+                    <div class="ranking-item">
+                        <span><strong>Outras seleções:</strong> (Espanha, Alemanha e surpresas)</span>
+                        <span>10% dos votos</span>
+                    </div>
+                </div>
+                <p>Independentemente de quem vencer, o importante para o 1º B é a resenha, a união e a torcida organizada na hora dos jogos!</p>
+            </section>
+
+            <section id="enem">
+                <h2>Como funciona o ENEM?</h2>
+                <p>Embora tenhamos acabado de entrar no Ensino Médio, o fantasma (ou a oportunidade!) do <strong>Exame Nacional do Ensino Médio (ENEM)</strong> já começa a aparecer nas nossas conversas. Afinal, ele é a principal porta de entrada para as universidades públicas e bolsas de estudo em todo o Brasil.</p>
+                <p>O ENEM é uma maratona de conhecimento dividida em dois domingos consecutivos. Funciona assim:</p>
+                
+                <ul class="enem-dicas">
+                    <li><strong>Primeiro Domingo:</strong> Foco em Ciências Humanas, Linguagens e Códigos, além da famigerada <strong>Redação Dissertativa-Argumentativa</strong> (que vale de 0 a 1000 pontos).</li>
+                    <li><strong>Segundo Domingo:</strong> É o dia das Ciências da Natureza e da Matemática (com suas 45 questões que exigem muita lógica e agilidade).</li>
+                </ul>
+                <br>
+                <p>A nota do ENEM não usa uma matemática simples de acertos e erros; ela utiliza o sistema <em>TRI (Teoria de Resposta ao Item)</em>, que valoriza a coerência das suas respostas. Nossa meta no 1º Ano B é começar a treinar desde já como "treineiros" para, quando chegar a nossa vez, garantir a vaga na faculdade!</p>
+            </section>
+        </main>
+
+        <aside>
+            <h3>📍 Informações</h3>
+            <div class="info-escola">
+                <p><strong>Instituição:</strong> C. E. Presidente Vargas</p>
+                <p><strong>Cidade:</strong> Pinhal de São Bento - PR</p>
+                <p><strong>Ano Letivo:</strong> 2026</p>
+                <p><strong>Modalidade:</strong> Novo Ensino Médio</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido orgulhosamente pela Turma do 1º Ano B. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
